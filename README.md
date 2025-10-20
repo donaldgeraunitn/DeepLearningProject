@@ -95,8 +95,3 @@ Key papers implemented and extended:
 - [CoOp](https://arxiv.org/abs/2109.01134) - Zhou et al., 2022  
 - [CoCoOp](https://arxiv.org/abs/2203.05557) - Zhou et al., 2022
 - [LoRA](https://arxiv.org/abs/2106.09685) - Hu et al., 2022
-
-## 📝 License
-
-This project is part of an academic course assignment. Code is provided for educational purposes.
----
